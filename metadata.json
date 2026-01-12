@@ -1,0 +1,5 @@
+{
+  "name": "VRM Avatar Chatbot",
+  "description": "A 3D interactive chatbot using Google Gemini and VRM avatars. The avatar reacts emotionally to the conversation context.",
+  "requestFramePermissions": []
+}
